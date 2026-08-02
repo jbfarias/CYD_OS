@@ -1,10 +1,10 @@
-# S3OS Writer — ESP32 CYD
+# CYD_OS
 
-Firmware de escrita sem distrações para a placa ESP32-2432S028R, conhecida como CYD. O projeto usa ESP-IDF com Arduino-ESP32 como componente, tela touch, teclado Bluetooth HID Classic/BLE, editor de texto, gerenciador de arquivos, armazenamento interno LittleFS e cartão microSD.
+Firmware de escrita sem distrações para a placa ESP32-2432S028R, conhecida como CYD. O projeto usa ESP-IDF com Arduino-ESP32 como componente, tela touch, teclado Bluetooth HID Classic/BLE, editor de texto, gerenciador de arquivos, armazenamento interno LittleFS e cartão microSD. Baseado no 3OS Writer — ESP32 CYD.
 
 ## Estado da versão
 
-**Versão:** 11.1
+**Versão:** 1.11
 
 Esta versão consolida:
 
@@ -21,7 +21,7 @@ Esta versão consolida:
 - correção do subtipo da partição `littlefs`;
 - remoção da opção obsoleta `CONFIG_BT_SSP_ENABLED`.
 
-> O pacote foi consolidado e revisado estaticamente. A correção v11.1 ainda precisa ser compilada e validada fisicamente na placa pelo mantenedor.
+> O pacote foi consolidado e revisado estaticamente. A correção v1.11 ainda precisa ser compilada e validada fisicamente na placa pelo mantenedor.
 
 ## Hardware previsto
 
