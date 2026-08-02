@@ -1,0 +1,27 @@
+# ESP-IDF generated files
+build/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+managed_components/
+
+# Downloaded local dependency
+components/Arduino_GFX/
+
+# IDE and OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and binaries
+*.log
+*.bin
+*.elf
+*.map
+
+# Local backups
+backup_antes_*/
+*.antes_*
+*.bak

@@ -1,0 +1,10 @@
+S3OS WRITER v11.1 — PACOTE PARA GITHUB
+
+1. A primeira instalação exige gravação completa porque a tabela de partições mudou.
+2. Depois dela, use COMPILAR_RAPIDO.command para alterações normais.
+3. O modo AUTO usa o SD apenas quando ele passa em teste real de escrita.
+4. Quando o SD falha, os documentos são salvos no LittleFS interno.
+5. Config e Diagnóstico são acessados por botões touch.
+6. Para sair do monitor ESP-IDF, pressione Ctrl + ].
+7. Leia README.md e a pasta docs/ antes de publicar.
+8. Nenhuma licença de código aberto foi selecionada; consulte docs/LICENSING.md.
