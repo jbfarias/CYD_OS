@@ -1,5 +1,8 @@
 # CYD_OS
 
+Cheap Yellow Display Operational System 
+CYDos
+
 Firmware de escrita sem distrações para a placa ESP32-2432S028R, conhecida como CYD. O projeto usa ESP-IDF com Arduino-ESP32 como componente, tela touch, teclado Bluetooth HID Classic/BLE, editor de texto, gerenciador de arquivos, armazenamento interno LittleFS e cartão microSD. Baseado no 3OS Writer — ESP32 CYD.
 
 ## Estado da versão
@@ -53,7 +56,7 @@ O script instala ou reutiliza o ESP-IDF em:
 
 Na primeira compilação, o Arduino-ESP32 e outras dependências são baixados pelo IDF Component Manager. O script `preparar_dependencias.sh` baixa Arduino_GFX 1.6.5.
 
-## Primeira gravação da v11.1
+## Primeira gravação da v1.11
 
 A tabela de partições mudou para incluir LittleFS. Portanto, a primeira gravação precisa ser completa:
 
